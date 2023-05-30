@@ -125,7 +125,7 @@ Verwenden Sie einen kostenlosen
 <br>
 <img width="500" 
 src="
-https://github.com/spotilike/wiki/assets/76701186/998d7a30-ec09-45db-b3cd-b92c5a8c06b3
+https://github.com/spotilike/wiki/assets/76701186/71cbe9a1-ce3b-4414-a4de-774dffeee21c
 ">
 <br>
 App &gt; Bonuskarten &gt; select a bonus card &gt; select an uncollected stamp &gt; Kostenlosen Gratis-Stempel verwenden
