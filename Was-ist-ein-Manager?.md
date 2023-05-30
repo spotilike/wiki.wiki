@@ -6,9 +6,7 @@ Ein Benutzer eines spotilike managerportals wird als spotilike manager bezeichne
 Managers / Benutzer (List Screen) 
 <br>
 <img width="929" 
-src="
-https://user-images.githubusercontent.com/76701186/233361236-33a86e1a-4679-4826-9efb-deb52666d537.png
-">
+src="https://user-images.githubusercontent.com/76701186/233361236-33a86e1a-4679-4826-9efb-deb52666d537.png">
 <br> 
 https://manager.spotilike.com/web/managers
 </p>
