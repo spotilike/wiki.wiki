@@ -1,3 +1,5 @@
+# Ort
+
 Orte sind eines der grundlegenden Konzepte in spotilike. Während die Spots einen sehr spezifischen Ort darstellen, der mit den Längengradwerten lokalisiert werden kann, und Städte eine eher generische Region darstellen, die ein weites Gebiet auf tDie Karte, ein Ort ist etwas zwischen einem Ort und einer Stadt. Ein fleckiger Ort repräsentiert einen bestimmten Bereich, der sich normalerweise innerhalb einer Stadt befindet. Ein Ort hat zwar eine Adresse ähnlich einem Spot, aber er hat auch einen Radius in Metern, der die Umgebung abdeckt.
 
 <p align="center">
