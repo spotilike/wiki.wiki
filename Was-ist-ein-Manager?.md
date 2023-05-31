@@ -7,6 +7,11 @@ Managers / Benutzer (List Screen)
 <br>
 <img width="929" 
 src="https://user-images.githubusercontent.com/76701186/233361236-33a86e1a-4679-4826-9efb-deb52666d537.png">
-<br> 
+<br>
+<a href="
 https://manager.spotilike.com/web/managers
+">
+https://manager.spotilike.com/web/managers
+</a>
 </p>
+
