@@ -10,7 +10,7 @@ Der Hauptzweck der Dateielemente besteht darin, Bilder hochzuladen, die als Vorl
 
 _Weitere Informationen finden Sie in der config.paperclip_defaults im Code._
 
-Wie erstelle ich ein Dateielement?
+## Wie erstelle ich ein Dateielement?
 
 Um ein neues File Item anzulegen, wählen Sie 'Dateien' aus den Navigationspunkten des managerportals aus und klicken Sie in der oberen Leiste auf die Schaltfläche 'Neues Datei-Element anlegen'. Es sollte ein Formular geöffnet werden, das wie das folgende Formular aussieht.
 
