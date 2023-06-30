@@ -1,3 +1,9 @@
+# Table of Contents
+
+* [Home](#home)
+* [Was ist ein Deal?](#was-ist-ein-deal)
+* [Was ist ein Ort?](#was-ist-ein-ort)
+
 # Einleitung
 
 spotilike ist ein Projekt, das es den Menschen leicht macht, sich mit den Points of Interest in ihrer Umgebung zu verbinden. Obwohl die Hauptmotivation hinter spotilike darin besteht, Benutzer mit den Spots zu verbinden, die zuvor keine angemessene Darstellung im Web hatten, ist es nicht nur darauf beschränkt, sondern ist tatsächlich viel mehr. 
