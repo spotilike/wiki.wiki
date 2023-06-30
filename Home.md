@@ -1,7 +1,7 @@
 # Table of Contents
 
 * [Home](#home)
-* [Was ist ein Deal?](#was-ist-ein-deal)
+* [Was ist ein Deal?](./Was-ist-ein-Deal)
 * [Was ist ein Ort?](#was-ist-ein-ort)
 
 # Einleitung
