@@ -1,8 +1,11 @@
-# Table of Contents
+# Inhalt
 
-* [Home](#home)
-* [Was ist ein Deal?](./Was-ist-ein-Deal%3F)
-* [Was ist ein Ort?](#was-ist-ein-ort)
+* [Eine Anleitung für das spotilike Managerportal](./Eine-Anleitung-für-das-spotilike-Managerportal)
+* [](./)
+* [](./)
+* [](./)
+* [](./)
+* [](./)
 
 # Einleitung
 
