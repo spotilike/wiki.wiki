@@ -1,7 +1,6 @@
 # Inhalt
 
 * [Eine Anleitung für das spotilike Managerportal](./Eine-Anleitung-für-das-spotilike-Managerportal)
-
 * [Was bedeutet ein Vorschlag Vorschläge?](./Was-bedeutet-ein-Vorschlag---Vorschläge%3F)
 * [Was ist ein Deal?](./Was-ist-ein-Deal%3F)
 * [Was ist ein Kunde?](./Was-ist-ein-Kunde%3F)
